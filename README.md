@@ -1,16 +1,14 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**me1dlinger/me1dlinger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Meidlinger
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img height="165" src="https://streak-stats.demolab.com/?user=me1dlinger&theme=light&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=me1dlinger&show_icons=true&theme=transparent&hide_border=true" />
+
+<br>
+
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=me1dlinger&theme=default&name=Meidlinger&title_color=2f81f7&icon_color=2f81f7&chart_color=2f81f7" />
+
+</div>
